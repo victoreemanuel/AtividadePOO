@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="6d732f80-066a-4ff3-b2d3-1b6ae06d2232" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/APILivro/src/main/java/com/example/APILivro/Controller/LivroController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/APILivro/src/main/java/com/example/APILivro/Model/LivroModel.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/APILivro/src/main/java/com/example/APILivro/Repository/LivroRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/APILivro/src/main/java/com/example/APILivro/Service/LivroService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/APILivro/src/main/java/com/example/APILivro/Service/LivroServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/APITEST/src/main/java/com/example/APITEST/Model/Livro.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/APITEST/src/main/java/com/example/APITEST/Repository/LivroRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/APITEST2/src/main/java/Model/Livro.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/APITEST2/src/main/java/Model/Repository/LivroRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/ApiEscola/src/main/java/com/example/ApiEscola/model/ApiEscolaModel.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/ApiEscola/src/main/java/com/example/ApiEscola/repository/ApiEscolaRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/ApiEscola/src/main/java/com/example/ApiEscola/service/ApiEscolaService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/LivroAPI/src/test/java/Model/Livro.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/LivroAPI/src/test/java/Repository/LivroRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/LivroAPI/src/test/java/com/example/LivroAPI/LivroApiApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/USUARIO/src/main/java/com/example/USUARIO/UsuarioController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/USUARIO/src/main/java/com/example/USUARIO/UsuarioModel.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/USUARIO/src/main/java/com/example/USUARIO/UsuarioRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/cliente/src/main/java/com/example/cliente/Controller/ClienteController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/cliente/src/main/java/com/example/cliente/Repository/ClienteRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/cliente/src/main/java/com/example/cliente/Service/ClienteService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/escola/src/main/java/com/example/escola/model/EscolaModel.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/escola/src/main/java/com/example/escola/repository/EscolaRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/escola/src/main/java/com/example/escola/service/EscolaService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/produto/src/main/java/com/example/produto/controller/ProdutoController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/produto/src/main/java/com/example/produto/model/ProdutoModel.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/produto/src/main/java/com/example/produto/repository/ProdutoRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/produto/src/main/java/com/example/produto/service/ProdutoService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/sistusuario/src/main/java/com/example/sistusuario/Controller/UserController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/sistusuario/src/main/java/com/example/sistusuario/Model/UserModel.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/sistusuario/src/main/java/com/example/sistusuario/Repository/UserRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/sistusuario/src/main/java/com/example/sistusuario/Service/UserService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/task/src/main/java/com/example/task/Controller/TaskController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/task/src/main/java/com/example/task/Repository/TaskRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/task/src/main/java/com/example/task/Service/TaskService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/user/src/main/java/com/example/user/model/UserModel.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/user/src/main/java/com/example/user/repository/UserRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/EXERCICIOS - PATICA/user/src/main/java/com/example/user/service/UserService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/Lista Exercicios - SpringBoot API/Pedidos/src/main/java/com/example/Pedidos/Controller/CustomerController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/Lista Exercicios - SpringBoot API/Pedidos/src/main/java/com/example/Pedidos/Controller/OrderController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/Lista Exercicios - SpringBoot API/Pedidos/src/main/java/com/example/Pedidos/Model/CustomerModel.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/Lista Exercicios - SpringBoot API/Pedidos/src/main/java/com/example/Pedidos/Model/OrderModel.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/Lista Exercicios - SpringBoot API/Pedidos/src/main/java/com/example/Pedidos/Repository/CustomerRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/Lista Exercicios - SpringBoot API/Pedidos/src/main/java/com/example/Pedidos/Repository/OrderRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/Lista Exercicios - SpringBoot API/Pedidos/src/main/java/com/example/Pedidos/Service/CustomerService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/Lista Exercicios - SpringBoot API/Pedidos/src/main/java/com/example/Pedidos/Service/OrderService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/Lista Exercicios - SpringBoot API/biblioteca/src/main/java/com/example/biblioteca/Controller/BibliotecaController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/Lista Exercicios - SpringBoot API/biblioteca/src/main/java/com/example/biblioteca/Model/BibliotecaModel.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/Lista Exercicios - SpringBoot API/biblioteca/src/main/java/com/example/biblioteca/Repository/BibliotecaRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/Lista Exercicios - SpringBoot API/biblioteca/src/main/java/com/example/biblioteca/Service/BibliotecaService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/Lista Exercicios - SpringBoot API/produto1/src/main/java/com/example/produto/Controller/ProdutoController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/Lista Exercicios - SpringBoot API/produto1/src/main/java/com/example/produto/Model/ProdutoModel.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/Lista Exercicios - SpringBoot API/produto1/src/main/java/com/example/produto/Repository/ProdutoRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../'/ADS/4° SEMESTRE/POO/Lista Exercicios - SpringBoot API/produto1/src/main/java/com/example/produto/Service/ProdutoService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../GestaoPessoas/src/main/java/com/example/GestaoPessoas/Controller/PessoaController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../GestaoPessoas/src/main/java/com/example/GestaoPessoas/Model/Pessoa.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../GestaoPessoas/src/main/java/com/example/GestaoPessoas/Repository/PessoaRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../GestaoPessoas/src/main/java/com/example/GestaoPessoas/Service/PessoaService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../ROBO DE NFE/robodenfe/src/test/java/com/example/robodenfe/config/EmailConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../ROBO DE NFE/robodenfe/src/test/java/com/example/robodenfe/scheduler/NotaFiscalScheduler.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../ROBO DE NFE/robodenfe/src/test/java/com/example/robodenfe/service/NotaFiscalService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../SWA - GESTÃO PESSOAS - ALL PROJECT/GestaoPessoas/src/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../SWA - GESTÃO PESSOAS - ALL PROJECT/GestaoPessoas/src/main/java/com/example/GestaoPessoas/Configuration/CorsConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../SWA - GESTÃO PESSOAS - ALL PROJECT/GestaoPessoas/src/main/java/com/example/GestaoPessoas/Configuration/WebMvcConfigurer.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../SWA - GESTÃO PESSOAS - ALL PROJECT/GestaoPessoas/src/main/java/com/example/GestaoPessoas/Controller/PessoaController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../SWA - GESTÃO PESSOAS - ALL PROJECT/GestaoPessoas/src/main/java/com/example/GestaoPessoas/Model/Pessoa.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../SWA - GESTÃO PESSOAS - ALL PROJECT/GestaoPessoas/src/main/java/com/example/GestaoPessoas/Repository/PessoaRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../SWA - GESTÃO PESSOAS - ALL PROJECT/GestaoPessoas/src/main/java/com/example/GestaoPessoas/Service/PessoaService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../School/src/main/java/com/example/School/Controller/StudentController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../School/src/main/java/com/example/School/Repository/StudentRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../School/src/main/java/com/example/School/Service/StudentService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../usuarios/usuario/src/main/java/com/example/usuario/controller/UsuarioController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../usuarios/usuario/src/main/java/com/example/usuario/model/UsuarioModel.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../usuarios/usuario/src/main/java/com/example/usuario/repository/UsuarioRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../../../usuarios/usuario/src/main/java/com/example/usuario/service/UsuarioService.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../../../../../" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/RPG/src/main/java/org/example/JogoRPG.java" root0="SKIP_HIGHLIGHTING" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="3540GQVHXKMxEPSxGYpK4V9VPSK" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/Área de Trabalho/FACULDADE - ADS/MATÉRIAS/POO/Atividades/Jogo RPG Java",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings"
+  }
+}]]></component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6d732f80-066a-4ff3-b2d3-1b6ae06d2232" name="Changes" comment="" />
+      <created>1762353941248</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1762353941248</updated>
+    </task>
+    <servers />
+  </component>
+</project>
